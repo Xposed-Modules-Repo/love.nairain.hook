@@ -60,7 +60,7 @@ Rain 是一个基于现代 Xposed API 的免费模块，为已适配应用提供
 
 ## 环境要求
 
-- **Android 10及以上**：模块 APK 的最低安装要求为 Android 9，但部分功能需要 Android 10 及以上。
+- 最低支持 **Android 9（API 28）**。
 - **支持 libxposed API 102 的框架**：例如支持该 API 的 LSPosed 版本。
 
 ## 使用教程
